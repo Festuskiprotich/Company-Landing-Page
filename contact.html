@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact - BrightTech Solutions</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body class="light-theme">
+  <header class="main-header">
+    <div class="container">
+      <div class="logo">BrightTech <span class="accent">+</span></div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">Company</a>
+        <a href="services.html">Product portfolio</a>
+        <a href="contact.html">Contacts</a>
+      </nav>
+    </div>
+  </header>
+  
+  <section class="contact-page">
+    <div class="container contact-container">
+      <div class="contact-intro">
+        <h1 class="page-title">Get in<br>Touch</h1>
+        <p>Have a question or want to work together? We'd love to hear from you. Fill out the form below and we'll get back to you as soon as possible.</p>
+      </div>
+      
+      <form class="contact-form" action="#" method="post">
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input type="text" id="name" name="name" placeholder="John Doe" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="john@example.com" required>
+        </div>
+        
+        <div class="form-group">
+          <label for="company">Company (Optional)</label>
+          <input type="text" id="company" name="company" placeholder="Your Company">
+        </div>
+        
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" placeholder="Tell us about your project..." required></textarea>
+        </div>
+        
+        <button type="submit" class="submit-btn">Send Message →</button>
+      </form>
+      
+      <div class="contact-info">
+        <div class="info-card">
+          <h3>Email</h3>
+          <p>info@brighttech.com<br>support@brighttech.com</p>
+        </div>
+        
+        <div class="info-card">
+          <h3>Phone</h3>
+          <p>+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+        </div>
+        
+        <div class="info-card">
+          <h3>Office</h3>
+          <p>123 Tech Street<br>San Francisco, CA 94105</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>
+
+  <footer>
+    <p>&copy; <span id="year"></span> BrightTech Solutions. All rights reserved.</p>
+    <p class="footer-credit">Designed & Developed by <a href="https://github.com/Festuskiprotich" target="_blank">Festus Kiprotich</a></p>
+  </footer>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
